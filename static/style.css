@@ -1,0 +1,124 @@
+/* ---------------------------
+   Reset & Base Styles
+---------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ---------------------------
+   Container
+---------------------------- */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ---------------------------
+   Headers
+---------------------------- */
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #1a73e8;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #1a73e8;
+    border-bottom: 2px solid #1a73e8;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* ---------------------------
+   Form
+---------------------------- */
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+input[type="text"] {
+    flex: 1 1 400px;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #1a73e8;
+    box-shadow: 0 0 5px rgba(26, 115, 232, 0.3);
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #1a73e8;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1558b0;
+}
+
+/* ---------------------------
+   Job & Email Blocks
+---------------------------- */
+pre {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin-top: 10px;
+    border: 1px solid #ddd;
+    white-space: pre-wrap; /* wrap long text */
+}
+
+/* ---------------------------
+   Error Messages
+---------------------------- */
+.error {
+    color: #d93025;
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* ---------------------------
+   Responsive
+---------------------------- */
+@media (max-width: 600px) {
+    form {
+        flex-direction: column;
+    }
+
+    input[type="text"], button {
+        width: 100%;
+    }
+}

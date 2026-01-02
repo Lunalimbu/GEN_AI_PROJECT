@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Email Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <h1>Job Email Generator</h1>
+    <form method="post">
+        <input type="text" name="job_url" placeholder="Enter job URL" required>
+        <button type="submit">Generate Email</button>
+    </form>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    {% if job %}
+        <h2>Job Details</h2>
+        <pre>{{ job }}</pre>
+    {% endif %}
+
+    {% if email %}
+        <h2>Generated Cold Email</h2>
+        <pre>{{ email }}</pre>
+    {% endif %}
+</body>
+</html>
